@@ -1,0 +1,73 @@
+{% set active_page = 'contatos' %}
+{% extends "base.html" %}
+
+{% block title %}Universo RPG - Contatos{% endblock %}
+
+{% block hero %}
+<section>
+    <div>
+        <h1>Participe da Comunidade</h1>
+        <p>Entre em contato para encontrar grupos abertos ou tirar dúvidas sobre como começar a jogar.</p>
+    </div>
+</section>
+{% endblock %}
+
+{% block content %}
+<div class="container mt-3 card_b">
+    <div class="row g-4">
+
+        <div class="col-md-7">
+            <h2>Envie sua mensagem</h2>
+            <form action="#" method="post">
+                <div class="mb-3">
+                    <label for="nome" class="form-label text-warning">Nome Completo</label>
+                    <input type="text" class="form-control bg-dark text-white border-secondary" id="nome" name="nome" placeholder="Digite seu nome" required>
+                </div>
+
+                <div class="mb-3">
+                    <label for="email" class="form-label text-warning">E-mail</label>
+                    <input type="email" class="form-control bg-dark text-white border-secondary" id="email" name="email" placeholder="nome@exemplo.com" required>
+                </div>
+
+                <div class="mb-3">
+                    <label for="assunto" class="form-label text-warning">Assunto</label>
+                    <select class="form-select bg-dark text-white border-secondary" id="assunto" name="assunto">
+                        <option selected disabled>Selecione uma opção...</option>
+                        <option value="1">Quero aprender a jogar</option>
+                        <option value="2">Procurando mesa / grupo</option>
+                        <option value="3">Dúvidas sobre o portal</option>
+                        <option value="4">Outros assuntos</option>
+                    </select>
+                </div>
+
+                <div class="mb-3">
+                    <label for="mensagem" class="form-label text-warning">Mensagem</label>
+                    <textarea class="form-control bg-dark text-white border-secondary" id="mensagem" name="mensagem" rows="4" placeholder="Escreva sua mensagem aqui..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-warning fw-bold w-100">Enviar Mensagem</button>
+            </form>
+        </div>
+
+        <div class="col-md-5">
+            <h2>Outros canais</h2>
+            <div class="card">
+                <div class="card-body">
+                    <h4 class="card-title">E-mail de Suporte</h4>
+                    <p class="card-text">suporte@universorpg.local</p>
+
+                    <h4 class="card-title">Telefone / WhatsApp</h4>
+                    <p class="card-text">(00) 90000-0000</p>
+
+                    <h4 class="card-title">Encontros</h4>
+                    <p class="card-text">Mesas presenciais nas principais capitais e partidas virtuais via Discord/Roll20.</p>
+
+                    <h4 class="card-title">Horário de Atendimento</h4>
+                    <p class="card-text">Segunda a Sexta: 14h às 22h</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+{% endblock %}

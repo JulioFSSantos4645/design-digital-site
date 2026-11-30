@@ -1,0 +1,69 @@
+{% set active_page = 'quemsomos' %}
+{% extends "base.html" %}
+
+{% block title %}Universo RPG - Quem Somos{% endblock %}
+
+{% block hero %}
+<section>
+    <div>
+        <h1>Sobre o Movimento RPG</h1>
+        <p>Entenda a origem e a evolução dessa forma de arte interativa que une pessoas ao redor da mesa há gerações.</p>
+    </div>
+</section>
+{% endblock %}
+
+{% block content %}
+<div class="container mt-3 card_b">
+    <h2>O que é RPG?</h2>
+    <p>Descubra os elementos fundamentais que tornam este jogo único.</p>
+    <div class="row g-3 mb-4">
+        <div class="col-md-4">
+            <div class="card h-100">
+                <div class="card-body">
+                    <h4 class="card-title">Interação e Diálogo</h4>
+                    <p class="card-text">As decisões dos jogadores moldam o rumo da história em tempo real.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card h-100">
+                <div class="card-body">
+                    <h4 class="card-title">Regras e Dados</h4>
+                    <p class="card-text">Mecânicas simples para resolver desafios e testes de sorte.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card h-100">
+                <div class="card-body">
+                    <h4 class="card-title">Imaginação Coletiva</h4>
+                    <p class="card-text">Um mundo vivo construído inteiramente na mente do grupo.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <h2>Funções Principais</h2>
+    <div class="row g-3">
+        <div class="col-md-6">
+            <div class="card h-100">
+                <div class="card-body">
+                    <h4 class="card-title">Mestre do Jogo</h4>
+                    <p class="card-text">Cria e narra os cenários, interpreta os PNJ e aplica as regras do sistema.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="card h-100">
+                <div class="card-body">
+                    <h4 class="card-title">Jogadores</h4>
+                    <p class="card-text">Criam e controlam os seus próprios heróis, tomando decisões no mundo do jogo.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
